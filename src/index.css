@@ -1,0 +1,24 @@
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+html {
+  box-sizing: border-box;
+}
+
+:root {
+  --text: #d8ebf8;
+  --background: #020508;
+  --primary: #86c5e9;
+  --secondary: #5a1a8e;
+  --accent: #4638dd;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--background);
+  color: var(--text);
+}
